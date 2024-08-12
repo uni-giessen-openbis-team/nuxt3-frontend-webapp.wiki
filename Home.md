@@ -6,6 +6,3 @@ This is a full test
 Link test: 
 
 [[Github test | link]] 
-
-
-
